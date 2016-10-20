@@ -1,6 +1,8 @@
 # Preservation Catalog
 The Preservation Catalog contains all of the federally subsidized affordable properties in DC, and some of the city-subsidized properties. 
+
 Flat file sample (April 2016 snapshot) here: https://s3.amazonaws.com/nhumphrey-misc/PresCat_Export_20160401.zip
+
 Browsable online version: http://www.neighborhoodinfodc.org/dcpreservationcatalog/index.html
 
 # Neighborhood Data
