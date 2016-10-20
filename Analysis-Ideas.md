@@ -1,0 +1,2 @@
+# Ideas
+* For each property, calculate the number of other properties (and/or housing units) within a given radius, or within a [neighborhood](http://opendatadc.org/dataset/neighborhood-boundaries-217-neighborhoods-washpost-justgrimes/resource/31ef1dd7-49a1-455e-b7e4-2c94576197f6), or all neighborhoods surrounding the initial neighborhood. Use as an indicator of 'needed to preserve economic diversity' (i.e. if the building is lost there are no longer affordable buildings in the neighborhood). 
