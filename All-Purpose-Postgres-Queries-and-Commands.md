@@ -18,5 +18,7 @@ You can also use `\d + [TABLE NAME]`, but this prints out extra columns.
 
 ## Configure default startup file
 Postgres reads and executes commands from this file after it connects to the database, but before accepting normal commands. Add commands to it to specify your default preferences. The global file is located in the system configuration directory, which can be found by running: 
-`pg_config --sysconfdir`
+
+> `pg_config --sysconfdir`
+
 On a Mac, this should point you to a directory named `postgresql`. If no directory exists, create it, `cd` to it, and create  a text file named `psqlrc`.
