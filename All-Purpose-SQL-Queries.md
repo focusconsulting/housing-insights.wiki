@@ -10,5 +10,5 @@ You can also use `\dt`, but this prints out extra columns.
 
 You can also use `\d + [TABLE NAME]`, but this prints out extra columns. 
 
-## View all PostGres commands
+## View all Postgres commands
 `\?` 
