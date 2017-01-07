@@ -1,4 +1,4 @@
-A running list of all-purpose, PostGres-specific queries for general data analysis and organization.  
+A running list of all-purpose, Postgres-specific queries for general data analysis and organization.  
 
 ## Print all table names in a database
 `SELECT table_name FROM information_schema.tables WHERE table_schema ='public';`
