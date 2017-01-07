@@ -8,7 +8,7 @@ You can also use `\dt`, but this prints out extra columns.
 ### Print all column names in a table
 `SELECT column_name FROM information_schema.columns WHERE table_name='YOUR TABLE NAME HERE';`
 
-You can also use `\d + [YOUR TABLE NAME]`, but this prints out extra columns. 
+You can also use `\d + [TABLE NAME]`, but this prints out extra columns. 
 
 ### View all PostGres commands
 `\?` 
