@@ -10,6 +10,11 @@ You can also use `\dt`, but this prints out extra columns.
 
 You can also use `\d + [TABLE NAME]`, but this prints out extra columns. 
 
+## Print the data types for each column in a table
+`SELECT table_name, column_name, data_type FROM information_schema.columns WHERE table_schema='public';`
+
+You can change the `table_schema` value to be whatever you want.  
+
 ## View all Postgres commands
 `\?` 
 
