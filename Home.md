@@ -6,4 +6,4 @@ The three main components of the wiki are:
 
 2) [[Working list of ideas|Analysis Ideas]] of data analysis we could perform to create insights for our end users.
 
-3). [[All-purpose SQL queries|All Purpose Postgres Queries and Commands]] for general reference and data organization. Consider this a tips and tricks list. Feel free to add to this as you discover new things.  
+3). [[All-purpose SQL queries|All Purpose Postgres Queries and Commands]] for general reference and data organization. Consider this a tips and tricks list. Feel free to add to it as you discover new things.  
