@@ -25,3 +25,9 @@
 
 * [Neighborhood Centroids](http://opendata.dc.gov/datasets/c4b0cd43d50949e98e57de9f22b455fc_35)
 * [Neighborhood Cluster - Boundaries](http://opendata.dc.gov/datasets/f6c703ebe2534fc3800609a07bad8f5b_17?geometry=-78.321%2C38.747%2C-75.708%2C39.068)
+
+
+
+## Data sources to explore
+
+* https://www.epa.gov/smartgrowth/smart-location-mapping#SLD
