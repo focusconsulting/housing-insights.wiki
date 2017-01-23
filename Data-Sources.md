@@ -31,3 +31,7 @@
 ## Data sources to explore
 
 * https://www.epa.gov/smartgrowth/smart-location-mapping#SLD
+
+
+# How to know what data to include:
+* https://octo.quickbase.com/db/bjc34b76f?a=showpage&pageid=37
