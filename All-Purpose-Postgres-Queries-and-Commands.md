@@ -1,4 +1,12 @@
-A running list of all-purpose, Postgres-specific queries and CLI commands for general data analysis and organization.  
+A running list of all-purpose, Postgres-specific queries and CLI commands for general data analysis and organization. Most of these are designed for Postgres' [psql](https://www.postgresql.org/docs/9.6/static/app-psql.html) interface. 
+
+## Make a local copy of the database
+First, create a new database on your machine using `createdb db_name`. Then:
+
+`pg_dump -h host1 dbname | psql -h host2 dbname`
+
+[Reference.](https://www.postgresql.org/docs/9.6/static/backup-dump.html)
+  
 
 ## Print all table names in a database
 `SELECT table_name FROM information_schema.tables WHERE table_schema ='public';`
